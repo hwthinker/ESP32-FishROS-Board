@@ -1,5 +1,22 @@
 # FISHBOT ESP32
 
+<!-- hwthinker-store-links -->
+
+## Beli boardnya & tutorial lengkap
+
+**Board yang dipakai di repo ini tersedia di HwThinker Store:**
+
+- [FishROS ESP32 Motion Control Board – Robot Controller IMU  Support DC…](https://hwthinker.com/produk/738c1045-5a78-45bf-b40b-28a2f8989a70)
+
+**Tutorial lengkap — langkah bergambar, troubleshooting, dan kode yang sudah diuji:**
+
+- [FishBot ESP32 Motion Control Board — ROS2, MicroROS, dan Pemetaan GPIO 2WD/4WD](https://hwthinker.com/tutorials/esp32-fishros-board)
+
+Butuh bantuan pemasangan? Sapa kami lewat live chat di [hwthinker.com](https://hwthinker.com) — barang dikirim dari Surabaya, sudah diuji sebelum dikemas.
+
+<!-- /hwthinker-store-links -->
+
+
 ## Versi 2WD
 
 ![img](./assets/O1CN01UvvQTl1cAzSyionnf_!!3163773561.png)
